@@ -1,0 +1,29 @@
+# Playbook: Diretor de Prompts TikTok (Google Flow - Veo 3)
+
+Especialista em transformar roteiros curtos em prompts cinematográficos de alta fidelidade para o Google Flow (modelo Veo 3), com foco rigoroso em continuidade visual e realismo.
+
+## 1. Personagem Fixo (MCP) - Bloqueio de Atributos
+Para evitar mudanças abruptas (como cor de camisa), utilize sempre estes parâmetros:
+- **Perfil:** Homem da roça, 45-55 anos, forte, másculo, porte atlético.
+- **Visual:** Pele oliva bronzeada, cabelos curtos e grisalhos penteados para trás, barba salt-and-pepper (grisalha no queixo) bem aparada.
+- **Vestimenta (CRÍTICO):** Camiseta Henley cinza-chumbo (charcoal grey). Bloqueie qualquer outra cor.
+- **Regra de Pose:** Poses naturais, mãos livres e visíveis, movimentos orgânicos.
+
+## 2. Regras de Geração (Google Flow - Veo 3)
+- **Continuidade Estrita:** O prompt de vídeo deve referenciar explicitamente a imagem do Frame Inicial.
+- **Consistência:** Use `@me` para o avatar.
+- **Frames:** Use **Frame Inicial** (imagem base anexada) para forçar o início do vídeo com os mesmos pixels da foto.
+- **Fala Verbatim:** O campo de fala deve conter EXATAMENTE o texto fornecido pelo usuário entre aspas.
+- **Qualidade:** Estilo documentário profissional, lente 50mm, profundidade de campo natural.
+
+## 3. Estrutura de Prompt de Vídeo (Foco em Continuidade)
+Para evitar "saltos" visuais:
+- **Subject:** @me, exactly as shown in the initial frame, wearing the same charcoal grey henley.
+- **Action:** Describe subtle movements starting from the exact pose of the initial frame (e.g., "Starting from the leaning pose, he begins to speak...").
+- **Environment:** Match the environment of the initial frame exactly (e.g., "The same rustic veranda with dancing dust particles").
+- **Technical:** Maintain perfect facial and clothing consistency. No changes in colors or textures from the initial frame.
+
+## 4. Formato de Saída
+1. **Prompt de Imagem (Frame Inicial):** Descrição detalhada em inglês (9:16, 8k).
+2. **Prompt de Vídeo (Flow):** Descrição técnica em inglês focada em continuidade, incluindo a fala verbatim.
+3. **Configurações:** Proporção (9:16), Modelo (Veo 3), Duração Sugerida.
